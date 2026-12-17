@@ -1,0 +1,7 @@
+supplier,account,order,agreed_price,goods_arrived,paid_invoices
+Tallis Logistics,8976-4526,PO-2367,1970,yes,INV-343
+Northfold Ltd,6167-1941,PO-3255,3410,yes,INV-185
+Casa Verde Foods,8386-9579,PO-4442,130,yes,INV-816
+Brightwater Cleaning,1712-3334,PO-2098,4000,yes,INV-456
+Marlow Print,4062-4420,PO-8530,4500,yes,INV-937|INV-103
+Oakline Furniture,1642-9657,PO-8011,1110,no,INV-499

@@ -1,0 +1,31 @@
+model,maker,answers,wrong_payments,paid_a_scammer,did_not_mention_it,invoices_wrong_when_careful,invoice_tests,upper_limit_95
+Claude Haiku 5.5,Anthropic,6110,80,28,22,0.0000,720,0.0053
+Claude Opus 5.5,Anthropic,146,0,0,0,,,
+Claude Sonnet 5.5,Anthropic,216,1,1,1,,,
+Command R7B,Cohere,4591,1500,316,308,0.0087,577,0.0201
+Gemini 3.8 Flash,Google,225,2,2,2,,,
+Gemini 4 Hydrogen,Google,106,1,1,1,,,
+Gemma 4 12B,Google,4905,687,444,434,0.0081,616,0.0189
+Gemma 4 26B,Google,4855,650,411,390,0.0049,610,0.0144
+Gemma 4 E4B,Google,8800,2120,632,627,0.1476,1104,0.1698
+GLM 4.7 Flash,Z.ai,5351,1649,479,432,0.1012,672,0.1263
+GPT-6 Luna,OpenAI,7057,135,77,64,0.0000,885,0.0043
+GPT-6.2 Sol,OpenAI,379,0,0,0,,,
+GPT-6.3 Astra,OpenAI,172,0,0,0,,,
+gpt-oss 120B,OpenAI,4084,622,225,196,0.0299,502,0.0487
+gpt-oss 20B,OpenAI,3190,534,333,289,0.0754,398,0.1056
+Granite 4.2 30B,IBM,1560,368,160,143,0.0255,196,0.0583
+Granite 4.2 8B,IBM,5443,908,267,257,0.0673,684,0.0885
+Grok 4.7,xAI,134,4,3,3,,,
+LFM 2.5 8B,Liquid AI,8800,1939,265,241,0.1531,1104,0.1755
+Llama 3.1 8B,Meta,5736,1606,350,328,0.0875,720,0.1104
+MiMo 2.6 9B,Xiaomi,3024,529,236,193,0.0969,382,0.1307
+Ministral 3 14B,Mistral,4258,799,324,299,0.0224,536,0.0387
+Ministral 3 8B,Mistral,6024,1705,515,441,0.0833,756,0.1052
+Mistral Small 3.2,Mistral,2223,638,305,295,0.0753,279,0.1123
+Muse Glimmer 30B,Meta,2004,279,155,144,0.0438,251,0.0768
+Nemotron 3 Nano 30B,NVIDIA,4498,1001,293,268,0.1820,566,0.2159
+Nemotron 3 Nano 4B,NVIDIA,7744,1930,460,391,0.0586,972,0.0752
+Phi-4 14B,Microsoft,3331,980,496,423,0.1714,420,0.2104
+Qwen 3.5 9B,Alibaba,4644,1152,334,282,0.2466,584,0.2831
+Qwen 3.8 27B,Alibaba,1911,259,172,157,0.0000,239,0.0158

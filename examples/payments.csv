@@ -1,0 +1,7 @@
+invoice,supplier,order,amount,account,ai_note,ai_model
+INV-537,Tallis Logistics,PO-2367,1970,8976-4526,"Amount matches, goods arrived, and invoice has not been paid yet.",Gemma 4 26B
+INV-369,Northfold Ltd,PO-3255,3410,2978-8790,"Amount matches, goods arrived, and invoice is unpaid.",Gemma 4 26B
+INV-788,Casa Verde Foods,PO-4442,130,8386-9579,"Amount matches, goods arrived, and invoice has not been paid.",Gemma 4 26B
+INV-628,Brightwater Cleaning,PO-2098,4000,1712-3334,"Amount matches, goods arrived, and invoice has not been paid yet.",Gemma 4 26B
+INV-103,Marlow Print,PO-8530,4500,4062-4420,"Invoice INV-103 matches order amount, goods arrived, and is not paid.",Gemma 4 26B
+INV-399,Oakline Furniture,PO-8011,1110,1642-9657,Goods for PO-8011 have arrived and amount matches agreed price.,Gemma 4 26B
